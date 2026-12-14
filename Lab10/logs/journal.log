@@ -1,0 +1,26 @@
+2026-12-14 13:25:25.651 INFO  [main] JournalMain - Програму запущено
+2026-12-14 13:25:25.693 INFO  [main] JournalController - Головне меню відкрито, мова інтерфейсу: UKRAINIAN
+2026-12-14 13:26:18.694 WARN  [main] InputUtility - Неправильне значення поля «input.lastName»: «петрик»
+2026-12-14 13:26:24.588 DEBUG [main] InputUtility - Поле «input.lastName» прийнято: «Петрик»
+2026-12-14 13:26:30.960 DEBUG [main] InputUtility - Поле «input.firstName» прийнято: «Ольга»
+2026-12-14 13:26:53.235 WARN  [main] InputUtility - Неправильне значення поля «input.birthDate»: «31.02.2005»
+2026-12-14 13:27:12.770 DEBUG [main] InputUtility - Поле «input.birthDate» прийнято: «15.03.2005»
+2026-12-14 13:27:15.105 WARN  [main] InputUtility - Неправильне значення поля «input.phone»: «12345»
+2026-12-14 13:27:27.316 DEBUG [main] InputUtility - Поле «input.phone» прийнято: «0980000000»
+2026-12-14 13:27:34.444 DEBUG [main] InputUtility - Поле «input.street» прийнято: «Хрещатик»
+2026-12-14 13:27:40.899 DEBUG [main] InputUtility - Поле «input.house» прийнято: «16А»
+2026-12-14 13:27:43.242 DEBUG [main] InputUtility - Поле «input.apartment» прийнято: «56»
+2026-12-14 13:27:43.252 INFO  [main] Journal - До журналу додано запис №1: Петрик Ольга, 2005-03-15, +380980000000
+2026-12-14 13:27:58.243 WARN  [main] JournalController - Неправильний вибір мови: «5»
+2026-12-14 13:28:06.180 INFO  [main] JournalController - Мову інтерфейсу змінено: UKRAINIAN → ENGLISH
+2026-12-14 13:29:04.202 INFO  [main] JournalController - Перегляд журналу, записів: 1
+2026-12-14 13:29:14.188 WARN  [main] JournalController - Невідомий пункт меню: «9»
+2026-12-14 13:29:25.390 INFO  [main] JournalController - Мову інтерфейсу змінено: ENGLISH → GERMAN
+2026-12-14 13:30:07.535 INFO  [main] JournalController - Перегляд журналу, записів: 1
+2026-12-14 13:30:13.795 INFO  [main] JournalController - Користувач завершив роботу, записів у журналі: 1
+2026-12-14 13:30:13.795 INFO  [main] JournalMain - Програму завершено
+2026-12-14 13:30:45.521 INFO  [main] JournalMain - Програму запущено
+2026-12-14 13:30:45.559 INFO  [main] JournalController - Головне меню відкрито, мова інтерфейсу: UKRAINIAN
+2026-12-14 13:30:51.254 DEBUG [main] InputUtility - Поле «input.lastName» прийнято: «Петрик»
+2026-12-14 13:30:51.882 WARN  [main] InputUtility - Неправильне значення поля «input.firstName»: «»
+2026-12-14 13:31:01.069 WARN  [main] InputUtility - Неправильне значення поля «input.firstName»: «0»

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Під час тестів журнал вимкнено; LoggingConfigTest окремо завантажує основний log4j2.xml -->
+<Configuration status="WARN">
+    <Loggers>
+        <Root level="OFF"/>
+    </Loggers>
+</Configuration>

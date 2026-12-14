@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Налаштування Log4j2 (завдання 10.2).
+
+  Повідомлення відфільтровуються на двох рівнях:
+   1) рівень реєстратора (logger): кореневий реєстратор має рівень INFO, тому
+      повідомлення DEBUG із контролера, моделі та main відкидаються одразу і нікуди не потрапляють.
+      Реєстратор пакета com.company.journal.service має рівень DEBUG — його DEBUG-повідомлення проходять;
+   2) фільтр направника виводу (appender):
+      - Console пропускає лише WARN і вище (помилки введення та аварійні ситуації);
+      - File записує все, що пропустили реєстратори (INFO+, а для пакета service ще й DEBUG).
+-->
+<Configuration status="WARN">
+    <Properties>
+        <!-- шлях можна перевизначити системною властивістю -DlogFile=... -->
+        <Property name="logPath">${sys:logFile:-logs/journal.log}</Property>
+    </Properties>
+
+    <Appenders>
+        <Console name="Console" target="SYSTEM_OUT">
+            <ThresholdFilter level="WARN" onMatch="ACCEPT" onMismatch="DENY"/>
+            <!-- у консоль — лише коротке повідомлення; повний стек виклику пишеться у файл -->
+            <PatternLayout pattern="[%level] %msg%n" charset="UTF-8" alwaysWriteExceptions="false"/>
+        </Console>
+
+        <File name="File" fileName="${logPath}" append="true">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%t] %c{1} - %msg%n%throwable"
+                           charset="UTF-8"/>
+        </File>
+    </Appenders>
+
+    <Loggers>
+        <Logger name="com.company.journal.service" level="DEBUG"/>
+
+        <Root level="INFO">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="File"/>
+        </Root>
+    </Loggers>
+</Configuration>

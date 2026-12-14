@@ -1,0 +1,3 @@
+2026-12-14 13:37:42.389 INFO  [main] JournalController - controller-info
+2026-12-14 13:37:42.394 DEBUG [main] InputUtility - service-debug
+2026-12-14 13:37:42.394 WARN  [main] InputUtility - service-warn
